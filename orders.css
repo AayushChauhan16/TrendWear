@@ -1,0 +1,816 @@
+/* ==========================
+        GOOGLE FONT
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* ==========================
+        RESET
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f5f5;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* ==========================
+        HEADER
+========================== */
+
+header {
+    width: 100%;
+    background: #0d47a1;
+    color: white;
+}
+
+
+/* ==========================
+        NAVBAR
+========================== */
+
+.navbar {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo h2 {
+    color: white;
+    font-size: 32px;
+}
+
+.logo span {
+    color: #ffcc00;
+}
+
+
+/* ==========================
+        SEARCH BOX
+========================== */
+
+.search-box {
+    width: 40%;
+    display: flex;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    outline: none;
+    border-radius: 5px 0 0 5px;
+}
+
+.search-box button {
+    width: 55px;
+    border: none;
+    background: #ffcc00;
+    color: black;
+    border-radius: 0 5px 5px 0;
+}
+
+.search-box button:hover {
+    background: #ffd633;
+}
+
+
+/* ==========================
+        NAV ICONS
+========================== */
+
+.nav-icons {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-icons a {
+    color: white;
+    font-size: 15px;
+}
+
+.nav-icons a:hover {
+    color: #ffcc00;
+}
+
+.nav-icons i {
+    margin-right: 6px;
+}
+
+
+/* ==========================
+        MENU BAR
+========================== */
+
+.menu {
+    background: #0a3b88;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 12px;
+}
+
+.menu a {
+    color: white;
+    font-size: 15px;
+}
+
+.menu a:hover {
+    color: #ffcc00;
+}
+
+
+/* ==========================
+        MAIN
+========================== */
+
+.main {
+    width: 90%;
+    margin: 35px auto;
+}
+
+
+/* ==========================
+        BREADCRUMB
+========================== */
+
+.breadcrumb {
+    margin-bottom: 25px;
+    color: #666;
+    font-size: 15px;
+}
+
+.breadcrumb a {
+    color: #0d47a1;
+    font-weight: 500;
+}
+
+.breadcrumb span {
+    margin: 0 5px;
+}
+
+
+/* ==========================
+        ORDER BANNER
+========================== */
+
+.order-banner {
+    width: 100%;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .10);
+    margin-bottom: 40px;
+    padding: 45px 50px;
+}
+
+.banner-content h1 {
+    font-size: 40px;
+    color: #0d47a1;
+    margin-bottom: 15px;
+}
+
+.banner-content p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* ==========================
+        TRACKING SECTION
+========================== */
+
+.tracking-section {
+    margin-bottom: 60px;
+}
+
+
+/* ==========================
+        TRACKING BOX
+========================== */
+
+.tracking-box {
+    background: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, .08);
+    margin-bottom: 30px;
+}
+
+.tracking-box h2 {
+    color: #0d47a1;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.tracking-box > p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+
+/* ==========================
+        TRACKING INPUT
+========================== */
+
+.tracking-input {
+    display: flex;
+    width: 100%;
+    max-width: 650px;
+}
+
+.tracking-input input {
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #ddd;
+    outline: none;
+    border-radius: 5px 0 0 5px;
+    font-size: 15px;
+}
+
+.tracking-input button {
+    padding: 13px 25px;
+    border: none;
+    background: #0d47a1;
+    color: white;
+    border-radius: 0 5px 5px 0;
+    font-size: 15px;
+}
+
+.tracking-input button:hover {
+    background: #ffcc00;
+    color: #000;
+}
+
+
+/* ==========================
+        ERROR MESSAGE
+========================== */
+
+#errorMessage {
+    color: red;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+
+/* ==========================
+        ORDER RESULT
+========================== */
+
+.order-result {
+    background: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, .08);
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.order-header h2 {
+    color: #0d47a1;
+    margin-bottom: 5px;
+}
+
+.order-header p {
+    color: #666;
+    font-size: 14px;
+}
+
+.status-badge {
+    background: #ffcc00;
+    color: #000;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* ORDER CANCELLATION */
+
+.my-order-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.cancel-order-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.cancel-order-btn:hover {
+    background: #b02a37;
+}
+
+.cancel-message {
+    width: 90%;
+    margin: 20px auto;
+    padding: 12px 15px;
+    background: #e8f5e9;
+    color: #256029;
+    border-radius: 5px;
+}
+
+/* ==========================
+        ORDER TIMELINE
+========================== */
+
+.order-timeline {
+    position: relative;
+}
+
+.timeline-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    position: relative;
+    padding-bottom: 35px;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+
+/* Timeline Icon */
+
+.timeline-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    background: #ddd;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+
+.timeline-item.completed .timeline-icon {
+    background: #0d47a1;
+}
+
+.timeline-item.active .timeline-icon {
+    background: #ffcc00;
+    color: #000;
+}
+
+
+/* Timeline Text */
+
+.timeline-content h3 {
+    color: #0d47a1;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.timeline-content p {
+    color: #666;
+    font-size: 14px;
+}
+
+
+/* Connecting Line */
+
+.timeline-item:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    left: 22px;
+    top: 45px;
+    width: 2px;
+    height: calc(100% - 45px);
+    background: #ddd;
+}
+
+.timeline-item.completed:not(:last-child)::after {
+    background: #0d47a1;
+}
+
+/* MY ORDERS SECTION */
+
+.my-orders-section {
+    width: 90%;
+    margin: 40px auto;
+}
+
+.my-orders-section h2 {
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.my-orders-description {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.my-order-card {
+    background: #fff;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.my-order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+}
+
+.my-order-header h3 {
+    color: #1E3A8A;
+    margin-bottom: 8px;
+}
+
+.my-order-header p {
+    color: #666;
+    font-size: 14px;
+}
+
+.my-order-status {
+    background: #e8f0ff;
+    color: #1E3A8A;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.my-order-details {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.my-order-details div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.my-order-details span {
+    color: #777;
+    font-size: 13px;
+}
+
+.my-order-details strong {
+    color: #333;
+}
+
+.track-order-link {
+    display: inline-block;
+    background: #1E3A8A;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.track-order-link:hover {
+    background: #2E5BFF;
+}
+
+.no-orders {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    color: #666;
+    text-align: center;
+}
+
+
+/* ==========================
+        CANCEL ORDER BUTTON
+========================== */
+
+/* .cancel-order-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+
+    padding: 10px 18px;
+
+    background: #dc2626;
+    color: #fff;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.cancel-order-btn:hover {
+    background: #b91c1c;
+    transform: translateY(-2px);
+} */
+
+.my-order-buttons .cancel-order-btn {
+    display: inline-flex !important;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px !important;
+    background-color: #dc2626 !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 6px !important;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px !important;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.my-order-buttons .cancel-order-btn:hover {
+    background-color: #b91c1c !important;
+}
+
+
+@media (max-width: 600px) {
+    .my-order-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .my-order-details {
+        flex-direction: column;
+    }
+}
+
+/* ==========================
+        FOOTER
+========================== */
+
+footer {
+    width: 100%;
+    background: #0d47a1;
+    color: #fff;
+    margin-top: 60px;
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1500px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    padding: 50px 0;
+}
+
+.footer-container h3 {
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.footer-container p {
+    line-height: 1.8;
+    color: #f5f5f5;
+}
+
+.footer-container ul {
+    list-style: none;
+}
+
+.footer-container ul li {
+    margin-bottom: 12px;
+}
+
+.footer-container ul li a {
+    color: #fff;
+}
+
+.footer-container ul li a:hover {
+    color: #ffcc00;
+}
+
+.footer-container span {
+    color: #ffcc00;
+}
+
+.contact-list {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.contact-list i {
+    color: #ffcc00;
+    width: 18px;
+    text-align: center;
+}
+
+footer hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, .3);
+}
+
+footer > p {
+    text-align: center;
+    padding: 20px 0;
+}
+
+
+/* ==========================
+        RESPONSIVE
+========================== */
+
+@media (max-width: 992px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .nav-icons {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .navbar {
+        width: 95%;
+    }
+
+    .main {
+        width: 95%;
+    }
+
+    .order-banner {
+        padding: 35px 25px;
+    }
+
+    .banner-content h1 {
+        font-size: 32px;
+    }
+
+    .tracking-box,
+    .order-result {
+        padding: 25px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .contact-list li {
+        justify-content: center;
+    }
+}
+
+
+@media (max-width: 576px) {
+
+    .navbar {
+        padding: 12px 0;
+    }
+
+    .logo h2 {
+        font-size: 26px;
+    }
+
+    .nav-icons {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .order-banner {
+        padding: 25px 15px;
+    }
+
+    .banner-content h1 {
+        font-size: 27px;
+    }
+
+    .banner-content p {
+        font-size: 14px;
+    }
+
+    .tracking-box,
+    .order-result {
+        padding: 20px;
+    }
+
+    .tracking-input {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .tracking-input input {
+        border-radius: 5px;
+    }
+
+    .tracking-input button {
+        border-radius: 5px;
+    }
+
+    .order-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}
+
+
+@media (max-width: 400px) {
+
+    .banner-content h1 {
+        font-size: 24px;
+    }
+
+    .tracking-box h2 {
+        font-size: 23px;
+    }
+
+    .timeline-item {
+        gap: 12px;
+    }
+
+    .timeline-content h3 {
+        font-size: 16px;
+    }
+}

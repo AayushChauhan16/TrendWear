@@ -1,0 +1,546 @@
+
+/* ==========================
+        RESET
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f5f5;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ==========================
+        HEADER
+========================== */
+
+header {
+    width: 100%;
+    background: #0d47a1;
+    color: white;
+}
+
+/* ==========================
+        NAVBAR
+========================== */
+
+.navbar {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo h2 {
+    color: white;
+    font-size: 32px;
+}
+
+.logo span {
+    color: #ffcc00;
+}
+
+/* SEARCH BOX */
+
+.search-box {
+    width: 40%;
+    display: flex;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    outline: none;
+    border-radius: 5px 0 0 5px;
+}
+
+.search-box button {
+    width: 55px;
+    border: none;
+    background: #ffcc00;
+    color: black;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #ffd633;
+}
+
+/* NAV ICONS */
+
+.nav-icons {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-icons a {
+    color: white;
+    font-size: 15px;
+}
+
+.nav-icons a:hover {
+    color: #ffcc00;
+}
+
+.nav-icons i {
+    margin-right: 6px;
+}
+
+/* MENU BAR */
+
+.menu {
+    background: #0a3b88;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 12px;
+}
+
+.menu a {
+    color: white;
+    font-size: 15px;
+}
+
+.menu a:hover {
+    color: #ffcc00;
+}
+
+/* ==========================
+        FAQ BANNER
+========================== */
+
+.faq-banner {
+    width: 90%;
+    margin: 35px auto;
+    background: white;
+    border-radius: 12px;
+    padding: 65px 40px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+.faq-banner h1 {
+    color: #0d47a1;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.faq-banner p {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    background: #0d47a1;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #ffcc00;
+    color: #000;
+}
+
+/* ==========================
+        FAQ CONTAINER
+========================== */
+
+.faq-container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 50px auto;
+}
+
+.faq-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.faq-heading h2 {
+    font-size: 32px;
+    color: #0d47a1;
+    margin-bottom: 10px;
+}
+
+.faq-heading p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* ==========================
+        FAQ CATEGORY
+========================== */
+
+.faq-category {
+    margin-bottom: 35px;
+}
+
+.faq-category h3 {
+    color: #0d47a1;
+    font-size: 22px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #ddd;
+}
+
+.faq-category h3 i {
+    margin-right: 10px;
+    color: #ffb900;
+}
+
+/* ==========================
+        FAQ ITEM
+========================== */
+
+.faq-item {
+    background: white;
+    margin-bottom: 14px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.06);
+    overflow: hidden;
+    transition: .3s;
+}
+
+.faq-item:hover {
+    box-shadow: 0 7px 18px rgba(0,0,0,.12);
+}
+
+.faq-item summary {
+    position: relative;
+    padding: 20px 55px 20px 22px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: '\f107';
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    position: absolute;
+    right: 22px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #0d47a1;
+    font-size: 20px;
+    transition: .3s;
+}
+
+.faq-item[open] summary {
+    color: #0d47a1;
+}
+
+.faq-item[open] summary::after {
+    transform: translateY(-50%) rotate(180deg);
+}
+
+.faq-item p {
+    padding: 0 22px 20px;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* ==========================
+        SUPPORT SECTION
+========================== */
+
+.faq-support {
+    width: 90%;
+    margin: 60px auto;
+    padding: 45px 20px;
+    background: white;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+.faq-support > i {
+    font-size: 45px;
+    color: #0d47a1;
+    margin-bottom: 18px;
+}
+
+.faq-support h2 {
+    font-size: 28px;
+    color: #0d47a1;
+    margin-bottom: 12px;
+}
+
+.faq-support p {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.faq-support .btn i {
+    margin-right: 8px;
+}
+
+/* ==========================
+        FOOTER
+========================== */
+
+footer {
+    width: 100%;
+    background: #0d47a1;
+    color: white;
+    margin-top: 60px;
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1500px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    padding: 50px 0;
+}
+
+.footer-container h3 {
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.footer-container p {
+    line-height: 1.8;
+    color: #f5f5f5;
+}
+
+.footer-container ul {
+    list-style: none;
+}
+
+.footer-container ul li {
+    margin-bottom: 12px;
+}
+
+.footer-container ul li a {
+    color: white;
+}
+
+.footer-container ul li a:hover {
+    color: #ffcc00;
+}
+
+.footer-container span {
+    color: #ffcc00;
+}
+
+.contact-list {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.contact-list i {
+    color: #ffcc00;
+    width: 18px;
+    text-align: center;
+}
+
+footer hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid rgba(255,255,255,.3);
+}
+
+footer > p {
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* ==========================
+        RESPONSIVE DESIGN
+========================== */
+
+@media (max-width: 992px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .nav-icons {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        width: 95%;
+    }
+
+    .logo h2 {
+        font-size: 28px;
+    }
+
+    .menu {
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .faq-banner {
+        width: 95%;
+        padding: 45px 20px;
+    }
+
+    .faq-banner h1 {
+        font-size: 30px;
+    }
+
+    .faq-container {
+        width: 92%;
+    }
+
+    .faq-heading h2 {
+        font-size: 27px;
+    }
+
+    .faq-category h3 {
+        font-size: 20px;
+    }
+
+    .faq-item summary {
+        font-size: 15px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .contact-list li {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .logo h2 {
+        font-size: 24px;
+    }
+
+    .nav-icons {
+        gap: 15px;
+    }
+
+    .nav-icons a {
+        font-size: 13px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .faq-banner h1 {
+        font-size: 25px;
+    }
+
+    .faq-banner p {
+        font-size: 14px;
+    }
+
+    .faq-heading h2 {
+        font-size: 23px;
+    }
+
+    .faq-heading p {
+        font-size: 14px;
+    }
+
+    .faq-category h3 {
+        font-size: 18px;
+    }
+
+    .faq-item summary {
+        padding: 17px 45px 17px 15px;
+        font-size: 14px;
+    }
+
+    .faq-item summary::after {
+        right: 15px;
+    }
+
+    .faq-item p {
+        padding: 0 15px 17px;
+        font-size: 13px;
+    }
+
+    .faq-support h2 {
+        font-size: 23px;
+    }
+
+    .faq-support p {
+        font-size: 14px;
+    }
+
+    .footer-container {
+        width: 95%;
+        gap: 30px;
+    }
+}
